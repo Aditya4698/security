@@ -28,3 +28,9 @@ jobs:
 
       - name: test
         run: mvn test
+
+      - name: Cache Maven
+        uses: actions/cache@v4
+        with:
+          path: ~/.m2/repository
+          key: maven-${{ runner.os }}
