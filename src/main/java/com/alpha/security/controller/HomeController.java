@@ -10,4 +10,9 @@ public class HomeController {
     public String getHome() {
         return "Home";
     }
+
+    @GetMapping("/api/security/v1/house")
+    public String getHouse() {
+        return "House";
+    }
 }
