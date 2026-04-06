@@ -15,4 +15,9 @@ public class HomeController {
     public String getHouse() {
         return "House";
     }
+
+    @GetMapping("/api/security/v1/villa")
+    public String getVilla() {
+        return "Villa";
+    }
 }

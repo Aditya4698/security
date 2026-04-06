@@ -12,10 +12,6 @@ import org.springframework.security.provisioning.InMemoryUserDetailsManager;
 @EnableWebSecurity
 public class SecurityConfig {
 
-    // This class can be used to configure security settings
-    // For example, you can override methods to customize authentication, authorization, etc.
-    // Currently, it is empty and uses default security settings.
-
     @Bean
     public UserDetailsService userDetailsService() {
         UserDetails admin = User.withUsername("admin")
